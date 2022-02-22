@@ -10,4 +10,4 @@ Esto tiene como propósito ayudar a la gente a iniciar su propio servidor de Dar
 
 **¿No tendrán problemas al publicar contenido de addons de paga?**
 No, solo estamos compartiendo la configuración de los addons y también la traducción de estos.
-Existen excepciones como los addons de <Code Blue> (Que en paz descanse) u otros addons que están de manera publica para su uso.
+Existen excepciones como los addons de **Code Blue** (Que en paz descanse) u otros addons que están de manera publica para su uso y que están compartidos aqui.
